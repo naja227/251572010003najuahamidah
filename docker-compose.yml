@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NAMA: "Najua Hamidah"
+        NIM: "251572010003"
+        PRODI: "Sistem Informasi"
+        KAMPUS: "STMIK Tazkia"
+        MINAT: "Cloud Computing, DevOps, dan Backend Development"
+        ALASAN: "Saya memilih bidang IT karena teknologi terus berkembang dan saya ingin memiliki kemampuan membangun solusi digital yang bermanfaat bagi banyak orang."
+        CITA: "Menjadi seorang Cloud Engineer atau DevOps Engineer yang mampu membangun infrastruktur modern, aman, dan scalable."
+    container_name: profile-najua
+    ports:
+      - "8103:80"
